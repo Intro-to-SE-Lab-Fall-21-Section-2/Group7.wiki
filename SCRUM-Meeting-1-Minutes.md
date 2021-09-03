@@ -12,7 +12,7 @@
 Jeff will handle the primary development of the back-end components.
 
 Ron, Sean, Kate will assist with the front-end development.
-````
+
 All will assist with the SRS.
 
 ***
