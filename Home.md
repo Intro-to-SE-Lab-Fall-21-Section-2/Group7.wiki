@@ -1,6 +1,4 @@
-# Welcome to the Group7 wiki page!!
-
-## Group Members:
+# Group Members:
 Jeff Tagen (Group Leader)
 
 Sean Douglas
