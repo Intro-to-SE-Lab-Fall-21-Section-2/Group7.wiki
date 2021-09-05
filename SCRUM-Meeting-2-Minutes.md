@@ -11,7 +11,7 @@
 # Meeting Schedule for the Week
 The group has decided this would be the only SCRUM meeting for the week due to incongruent time-zones and work schedules. We will communicate throughout the week over discord. Jeff has created a Group 7 specific sever and invited all members. We will use this communication mechanism to see if it works for the group. We will schedule another SCRUM meeting at the end of the week. 
 
-# Tentative Schedule for SRS Submission:
+# Tentative Schedule for SRS Submission
 SRS is due for review by Teaching Assistant (Md Rayhan Amin) on Thursday. The team will make modifications based on feedback and turn in final submission on Friday. There is come confusion of the schedule. Ron will reaching out to Amin on clarification of schedule.
 
 # User stories
