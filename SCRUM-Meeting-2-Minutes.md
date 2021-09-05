@@ -33,3 +33,5 @@ The group divided up the SRS and each member will take care of the following sec
 # Programming Language Discussion
 The group had a quick discussion on which language to us for development. Ron, Kate, and Sean did not have a preference and leaned on Jeff to provide feedback on his recommendation based on his development experience. The group agreed that PHP, HTML, and JavaScript would be used for development. Jeff has access to Tailwind UI and has agreed to let the group use it as well to aid in UI development. 
 
+# Design Considerations
+We want to develop something that is easy to use and clean. 
