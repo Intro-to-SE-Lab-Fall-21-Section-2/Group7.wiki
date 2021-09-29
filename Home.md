@@ -17,4 +17,4 @@ Ron Unz
 [SCRUM Meeting 2 on 9/5/21](https://github.com/Intro-to-SE-Lab-Fall-21-Section-2/Group7/wiki/SCRUM-Meeting-2-Minutes)<br />
 [SCRUM Meeting 3 on 9/9/21](https://github.com/Intro-to-SE-Lab-Fall-21-Section-2/Group7/wiki/SCRUM-Meeting-3-Minutes)<br>
 [SCRUM Meeting 4 on 9/19/21](https://github.com/Intro-to-SE-Lab-Fall-21-Section-2/Group7/wiki/SCRUM-Meeting-4-Minutes)<br>
-[SCRUM Meeting 5 on 9/25-26/21](https://github.com/Intro-to-SE-Lab-Fall-21-Section-2/Group7/wiki/SCRUM-Meeting-5-Minutes)
+[SCRUM Meeting 5 on 9/25/21-9/26/21](https://github.com/Intro-to-SE-Lab-Fall-21-Section-2/Group7/wiki/SCRUM-Meeting-5-Minutes)
