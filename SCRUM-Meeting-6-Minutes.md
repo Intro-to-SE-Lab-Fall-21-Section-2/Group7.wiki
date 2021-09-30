@@ -8,5 +8,5 @@
 
 ***
 # Current Status
-* Sequence diagrams have been constructed, committed (325ee4c2355729e22ba2db3c66a05861fb6bb99e) 
+* Sequence diagrams have been constructed, committed (https://github.com/Intro-to-SE-Lab-Fall-21-Section-2/Group7/commit/325ee4c2355729e22ba2db3c66a05861fb6bb99e) 
 
