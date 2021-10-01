@@ -22,5 +22,5 @@ All of the major items on the Todo list from the previous SCRUM meeting have bee
 
 There are some bugs to be ironed out with the inbox, but these will be addressed as updates during Sprint 3. 
 
-#Up Coming Meeting
+# Upcoming Meeting
 The group felt like enough progress was made this evening that the planned SCRUM meeting tomorrow morning at 9:00 am CDT is unnecessary. We will work asynchronous throughout the day over discord. 
