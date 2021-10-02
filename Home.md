@@ -25,4 +25,4 @@ Ron Unz
 ***
 # Future Progress
 
-[Spring 3 Plans](https://github.com/Intro-to-SE-Lab-Fall-21-Section-2/Group7/wiki/Sprint-3-Plans)
+[Sprint 3 Plans](https://github.com/Intro-to-SE-Lab-Fall-21-Section-2/Group7/wiki/Sprint-3-Plans)
