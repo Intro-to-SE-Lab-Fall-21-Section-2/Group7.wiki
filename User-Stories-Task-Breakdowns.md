@@ -44,7 +44,7 @@
 
 ***
 
-# User Story 2: E-mail Editor
+# User Story 3: E-mail Editor
 
 ## Priority: High
 ## Risk: Medium
@@ -64,7 +64,7 @@
 
 ***
 
-# User Story 3: Reply and Forward
+# User Story 4: Reply and Forward
 
 ## Priority: Medium
 ## Risk: Medium
@@ -89,7 +89,7 @@
 
 *TBD
 
-# User Story 3: Reply and Forward
+# User Story 5: Reply and Forward
 
 ## Priority: High
 ## Risk: Low
