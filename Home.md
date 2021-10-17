@@ -1,12 +1,14 @@
 # Group Members:
-Jeff Tagen (Group Leader)
 
 Sean Douglas
 
 Kate Phillips
 
-Ron Unz
+Ron Unz (Group Leader)
 
+Previous Memembers
+
+Jeff Tagen (Group Leader)
 
 ***
 
