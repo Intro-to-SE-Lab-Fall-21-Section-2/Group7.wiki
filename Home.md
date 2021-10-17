@@ -25,7 +25,8 @@ Jeff Tagen (Group Leader)
 [SCRUM Meeting 5 on 9/25/21-9/26/21](https://github.com/Intro-to-SE-Lab-Fall-21-Section-2/Group7/wiki/SCRUM-Meeting-5-Minutes)<br>
 [SCRUM Meeting 6 on 9/29/21](https://github.com/Intro-to-SE-Lab-Fall-21-Section-2/Group7/wiki/SCRUM-Meeting-6-Minutes)<br>
 [SCRUM Meeting 7 - Impromptu  Meeting 9/30/21](https://github.com/Intro-to-SE-Lab-Fall-21-Section-2/Group7/wiki/SCRUM-Meeting-7---Impromptu-Meeting)<br>
-[Scrum Meeting 8 on 10/15/21](https://github.com/Intro-to-SE-Lab-Fall-21-Section-2/Group7/wiki/--Scrum-Meeting-8-Minutes----10-17-21)
+[SCRUM Meeting 8 on 10/15/21](https://github.com/Intro-to-SE-Lab-Fall-21-Section-2/Group7/wiki/--Scrum-Meeting-8-Minutes----10-17-21)<br>
+[SCRUM Meeting 9 on 10/17/21](https://github.com/Intro-to-SE-Lab-Fall-21-Section-2/Group7/wiki/SCRUM-Meeting-9---10-17-21)
 
 ***
 # Future Progress
