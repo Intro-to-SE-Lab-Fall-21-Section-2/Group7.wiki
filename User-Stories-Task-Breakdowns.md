@@ -89,7 +89,7 @@
 
 *TBD
 
-# User Story 5: Reply and Forward
+# User Story 5: Logout
 
 ## Priority: High
 ## Risk: Low
