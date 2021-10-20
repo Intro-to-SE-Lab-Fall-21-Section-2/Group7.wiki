@@ -15,8 +15,9 @@
 * Write the functionality for a redirect back to the homepage after wrong username/password entry
 
 ## Acceptance Test:
-
-*TBD
+* If the user has an account, then the user must enter their first name, last name, email address, and password in the appropriate fields.
+* The user must click the "Submit" button to be logged in and brought to their inbox.
+* If the user puts in the wrong information, they will be brought back to the login page for another login attempt.
 
 
 ***
@@ -39,8 +40,11 @@
 * Develop code for hyperlinking to new page with entire email message
 
 ## Acceptance Test:
+* A user must login successfully before obtaining access to their inbox.
+* The inbox must have a list of emails, sorted in chronological order by date received, with new emails at the top.
+* The user must be able to distinguish which emails have been read or unread.
+* The user must be able to access the email editor from the inbox.
 
-*TBD
 
 ***
 
@@ -59,8 +63,12 @@
 ○ Create functionality t o check a receiver has been added to entered into the proper text box
 
 ## Acceptance Test:
+* The user must be able to enter the email address of a single recipient.
+* The user must be able to enter text into a subject field.
+* The user must be able to enter text into a message field.
+* The user must press a "Send" button to send the email to the specified recipient.
+* If the user does not enter text into the recipient field, the user must be prompted to do so before sending the email.
 
-*TBD
 
 ***
 
@@ -86,8 +94,13 @@
 
 
 ## Acceptance Test:
+* If the user has received an email, the user must be able to reply to that email and edit the message before sending.
+* If the user has received an email, the user must be able to forward that email and edit the message before sending.
+* Emails sent in reply to or as a forward of existing emails must include the text from the original email.
+* The user must be able to reply or forward emails to recipient(s) other than the person who sent the original email.
 
-*TBD
+
+***
 
 # User Story 5: Logout
 
@@ -102,5 +115,4 @@
 * Create mechanism that disconnects the user from the email messaging service
 
 ## Acceptance Test:
-
-*TBD
+* If the user presses the "Logout" button from the inbox, the user must be logged out and redirected to the login page. 
