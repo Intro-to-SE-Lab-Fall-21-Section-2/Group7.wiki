@@ -19,6 +19,8 @@
 * The user must click the "Submit" button to be logged in and brought to their inbox.
 * If the user puts in the wrong information, they will be brought back to the login page for another login attempt.
 
+Status: Pass
+
 
 ***
 
@@ -45,6 +47,8 @@
 * The user must be able to distinguish which emails have been read or unread.
 * The user must be able to access the email editor from the inbox.
 
+Status: Pass
+
 
 ***
 
@@ -68,6 +72,8 @@
 * The user must be able to enter text into a message field.
 * The user must press a "Send" button to send the email to the specified recipient.
 * If the user does not enter text into the recipient field, the user must be prompted to do so before sending the email.
+
+Status: Pass
 
 
 ***
@@ -99,6 +105,8 @@
 * Emails sent in reply to or as a forward of existing emails must include the text from the original email.
 * The user must be able to reply or forward emails to recipient(s) other than the person who sent the original email.
 
+Status: TBD
+
 
 ***
 
@@ -116,3 +124,5 @@
 
 ## Acceptance Test:
 * If the user presses the "Logout" button from the inbox, the user must be logged out and redirected to the login page. 
+
+Status: Pass
