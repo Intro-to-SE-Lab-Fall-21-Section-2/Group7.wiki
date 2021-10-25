@@ -105,7 +105,7 @@ Status: Pass
 * Emails sent in reply to or as a forward of existing emails must include the text from the original email.
 * The user must be able to reply or forward emails to recipient(s) other than the person who sent the original email.
 
-Status: TBD
+Status: Pass
 
 
 ***
