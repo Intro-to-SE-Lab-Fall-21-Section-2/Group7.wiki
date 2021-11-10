@@ -64,7 +64,7 @@ Status: Pass
 ## Task Breakdown:
 * Create front-end user HTML interface for Email editor: text box for editing text, text box for editing receiver, and text box for editing title
 * Create code for sending the email to the correct user over SMTP, function should work with the press of “send” button
-○ Create functionality t o check a receiver has been added to entered into the proper text box
+○ Create functionality to check a receiver has been added to entered into the proper text box
 
 ## Acceptance Test:
 * The user must be able to enter the email address of a single recipient.
@@ -126,3 +126,27 @@ Status: Pass
 * If the user presses the "Logout" button from the inbox, the user must be logged out and redirected to the login page. 
 
 Status: Pass
+
+***
+
+# User Story 6: Delete an Email
+
+## Priority: Medium
+## Risk: Medium
+## Core Feature
+## Story Points: 2
+## Sub Stories: 
+* I want to be able to delete an email without fear of losing an email forever that was accidentally deleted.
+
+## Task Breakdown:
+* Incorporate functionality to move an email from the inbox to the "Trash" folder
+* Create functionality to permanently remove an email from the "Trash" folder
+* Create functionality to move an email from the "Trash" folder back to the inbox
+
+## Acceptance Test:
+* The user must be able to select an email and move it to the "Trash" folder.
+* The user must be able to access the "Trash" folder once logged in.
+* The user must be able to select an email in the "Trash" folder and permanently delete it from the account.
+* The user must be able to select an email in the "Trash" folder and move it back to the inbox.
+
+Status: TBD
