@@ -139,6 +139,7 @@ Status: Pass
 * I want to be able to delete an email without fear of losing an email forever that was accidentally deleted.
 
 ## Task Breakdown:
+* Create a "Trash" folder
 * Incorporate functionality to move an email from the inbox to the "Trash" folder
 * Create functionality to permanently remove an email from the "Trash" folder
 * Create functionality to move an email from the "Trash" folder back to the inbox
