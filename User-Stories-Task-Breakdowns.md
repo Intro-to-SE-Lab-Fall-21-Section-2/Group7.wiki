@@ -43,11 +43,11 @@ Status: Pass
 
 ## Acceptance Test:
 * A user must login successfully before obtaining access to their inbox.
-* The inbox must have a list of emails, sorted in chronological order by date received, with new emails at the top.
+* The inbox must have a list of emails, sorted in chronological order by date received in inbox.
 * The user must be able to distinguish which emails have been read or unread.
 * The user must be able to access the email editor from the inbox.
 
-Status: Pass
+Status: Pass with exception; emails are not identified as read or unread.
 
 
 ***
@@ -91,7 +91,7 @@ Status: Pass
 
 ## Task Breakdown:
 ### Replies:
-*Create mechanism within the email displaying page for replying that redirects the user to the editor, button click
+* Create mechanism within the email displaying page for replying that redirects the user to the editor, button click
 * Create mechanism that copies the original message and pastes it to the messaging text box
 * Develop the function that automatically adds the original sender to the receiver text box
 
@@ -105,7 +105,7 @@ Status: Pass
 * Emails sent in reply to or as a forward of existing emails must include the text from the original email.
 * The user must be able to reply or forward emails to recipient(s) other than the person who sent the original email.
 
-Status: Pass
+Status: Pass with exception; the original message is not present in the reply or forwarded email.
 
 
 ***
@@ -150,4 +150,4 @@ Status: Pass
 * The user must be able to select an email in the "Trash" folder and permanently delete it from the account.
 * The user must be able to select an email in the "Trash" folder and move it back to the inbox.
 
-Status: TBD
+Status: Pass
